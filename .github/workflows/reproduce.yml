@@ -1,0 +1,20 @@
+name: Mark the saved answers again
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Every file matches MANIFEST.tsv
+        run: tail -n +2 MANIFEST.tsv | awk -F'\t' '{print $2" *"$1}' | sha256sum -c --quiet && echo "every file matches the list"
+      - name: Mark the saved answers again, no model runs
+        run: python reproduce.py

@@ -1,0 +1,65 @@
+[
+[
+1,
+"q8",
+"chain-m18",
+"unclean",
+true
+],
+[
+2,
+"q4",
+"chain-m27",
+"maybe right",
+false
+],
+[
+3,
+"f16",
+"chain-m25",
+"maybe right",
+false
+],
+[
+4,
+"f16",
+"chain-n09",
+"maybe right",
+false
+],
+[
+5,
+"q4",
+"chain-m25",
+"maybe right",
+false
+],
+[
+6,
+"noise",
+"chain-n09",
+"maybe right",
+false
+],
+[
+7,
+"f16",
+"chain-n41",
+"differ",
+false
+],
+[
+8,
+"q8",
+"chain-m08",
+"unclean",
+true
+],
+[
+9,
+"f16",
+"chain-m27",
+"maybe right",
+false
+]
+]

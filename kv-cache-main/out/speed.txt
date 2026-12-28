@@ -1,0 +1,37 @@
+Counter({('gemma', 'f16'): 560, ('gemma', 'q4'): 560, ('gemma', 'q8'): 560, ('qwen3', 'f16'): 560, ('qwen3', 'q4'): 560, ('qwen3', 'q8'): 560, ('qwen36', 'f16'): 560, ('qwen36', 'q4'): 560, ('qwen36', 'q8'): 560, ('gemma', 'noise'): 100, ('qwen3', 'noise'): 100, ('qwen36', 'noise'): 100, ('smoke2', 'f16'): 4, ('smoke2', 'q4'): 4, ('smoke2', 'q8'): 4, ('smoke3', 'f16'): 4, ('smoke3', 'q4'): 4, ('smoke3', 'q8'): 4, ('smoke', 'f16'): 4, ('smoke', 'q4'): 4, ('smoke', 'q8'): 4, ('smoke2', 'noise'): 2, ('smoke3', 'noise'): 2, ('smoke', 'noise'): 2})
+('gemma', 'chain', 'f16') 130 writes a second 116 | reads a second 8839 | word pieces read (31333, 31323, 31345)
+('gemma', 'chain', 'noise') 23 writes a second 117 | reads a second 6417 | word pieces read (31333, 31323, 31339)
+('gemma', 'chain', 'q4') 130 writes a second 102 | reads a second 8527 | word pieces read (31333, 31323, 31345)
+('gemma', 'chain', 'q8') 130 writes a second 100 | reads a second 8426 | word pieces read (31333, 31323, 31345)
+('gemma', 'tool', 'f16') 232 writes a second 125 | reads a second 9246 | word pieces read (13952, 13604, 14161)
+('gemma', 'tool', 'noise') 37 writes a second 126 | reads a second 6341 | word pieces read (13949, 13749, 14097)
+('gemma', 'tool', 'q4') 232 writes a second 118 | reads a second 8939 | word pieces read (13952, 13604, 14161)
+('gemma', 'tool', 'q8') 231 writes a second 118 | reads a second 8828 | word pieces read (13952, 13604, 14161)
+('qwen3', 'chain', 'f16') 130 writes a second 62 | reads a second 6000 | word pieces read (30096, 30084, 30105)
+('qwen3', 'chain', 'noise') 23 writes a second 62 | reads a second 5128 | word pieces read (30096, 30091, 30103)
+('qwen3', 'chain', 'q4') 130 writes a second 68 | reads a second 5704 | word pieces read (30096, 30084, 30105)
+('qwen3', 'chain', 'q8') 130 writes a second 67 | reads a second 5619 | word pieces read (30096, 30084, 30105)
+('qwen3', 'tool', 'f16') 360 writes a second 78 | reads a second 7355 | word pieces read (15471, 15025, 15593)
+('qwen3', 'tool', 'noise') 64 writes a second 77 | reads a second 6103 | word pieces read (15463, 15275, 15571)
+('qwen3', 'tool', 'q4') 363 writes a second 80 | reads a second 7086 | word pieces read (15471, 15025, 15593)
+('qwen3', 'tool', 'q8') 359 writes a second 80 | reads a second 7009 | word pieces read (15471, 15025, 15593)
+('qwen36', 'chain', 'f16') 130 writes a second 143 | reads a second 8462 | word pieces read (31339, 31325, 31347)
+('qwen36', 'chain', 'noise') 23 writes a second 143 | reads a second 5899 | word pieces read (31339, 31331, 31347)
+('qwen36', 'chain', 'q4') 130 writes a second 140 | reads a second 8367 | word pieces read (31339, 31325, 31347)
+('qwen36', 'chain', 'q8') 130 writes a second 141 | reads a second 8330 | word pieces read (31339, 31325, 31347)
+('qwen36', 'tool', 'f16') 406 writes a second 152 | reads a second 8069 | word pieces read (15580, 15128, 15704)
+('qwen36', 'tool', 'noise') 75 writes a second 154 | reads a second 5329 | word pieces read (15573, 15389, 15677)
+('qwen36', 'tool', 'q4') 407 writes a second 150 | reads a second 8002 | word pieces read (15580, 15128, 15704)
+('qwen36', 'tool', 'q8') 407 writes a second 151 | reads a second 7976 | word pieces read (15580, 15128, 15704)
+('smoke', 'tool', 'f16') 2 writes a second 69 | reads a second None | word pieces read None
+('smoke', 'tool', 'noise') 1 writes a second 58 | reads a second None | word pieces read None
+('smoke', 'tool', 'q4') 3 writes a second 47 | reads a second None | word pieces read None
+('smoke', 'tool', 'q8') 2 writes a second 55 | reads a second None | word pieces read None
+('smoke2', 'tool', 'f16') 2 writes a second 31 | reads a second None | word pieces read None
+('smoke2', 'tool', 'noise') 1 writes a second 53 | reads a second None | word pieces read None
+('smoke2', 'tool', 'q4') 3 writes a second 24 | reads a second None | word pieces read None
+('smoke2', 'tool', 'q8') 2 writes a second 35 | reads a second None | word pieces read None
+('smoke3', 'tool', 'f16') 2 writes a second 38 | reads a second None | word pieces read None
+('smoke3', 'tool', 'noise') 1 writes a second 36 | reads a second None | word pieces read None
+('smoke3', 'tool', 'q4') 3 writes a second 24 | reads a second None | word pieces read None
+('smoke3', 'tool', 'q8') 2 writes a second 27 | reads a second None | word pieces read None

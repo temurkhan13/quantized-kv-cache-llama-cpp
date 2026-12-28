@@ -1,0 +1,28 @@
+not squeezed: 70 of 96 right | {'4k': '100%', '16k': '81%', '48k': '38%'} | cut off 3 | no answer line 3 | reply that llama.cpp could not read 0 | theirs 66 of 96
+   reads and writes a second: {'4k': (7337, 130), '16k': (8811, 122), '48k': (6882, 106)} | whole texts read: 12 (theirs 12)
+   same mark as theirs: 86 of 96
+   same number of word pieces read as theirs: 96 of 96 (all wanted)
+8 bit: 67 of 96 right | {'4k': '97%', '16k': '75%', '48k': '38%'} | cut off 3 | no answer line 3 | reply that llama.cpp could not read 0 | theirs 63 of 96
+   reads and writes a second: {'4k': (7710, 125), '16k': (8652, 116), '48k': (6339, 83)} | whole texts read: 12 (theirs 12)
+   same mark as theirs: 86 of 96
+   same number of word pieces read as theirs: 96 of 96 (all wanted)
+4 bit: 68 of 96 right | {'4k': '100%', '16k': '69%', '48k': '44%'} | cut off 4 | no answer line 4 | reply that llama.cpp could not read 0 | theirs: not measured
+   reads and writes a second: {'4k': (8148, 123), '16k': (8842, 112), '48k': (6434, 83)} | whole texts read: 12 (theirs 12)
+   same number of word pieces read as theirs: 96 of 96 (all wanted)
+
+8 bit against not squeezed, by their rule: NOT RESOLVED | lengths used: ['4k', '16k', '48k'] 
+   pooled +3.1 points lost, 95% -1.0 to +8.3, only right without squeezing 6, only right with 3
+   4k +3.1 points lost, 95% +0.0 to +9.4, only right without squeezing 1, only right with 0
+   16k +6.2 points lost, 95% +0.0 to +18.8, only right without squeezing 3, only right with 1
+   48k +0.0 points lost, 95% -9.4 to +9.4, only right without squeezing 2, only right with 2
+
+4 bit against not squeezed, by their rule: NOT FREE | lengths used: ['4k', '16k', '48k'] 
+   pooled +2.1 points lost, 95% -5.2 to +9.4, only right without squeezing 9, only right with 7
+   4k +0.0 points lost, 95% +0.0 to +0.0, only right without squeezing 0, only right with 0
+   16k +12.5 points lost, 95% +12.5 to +12.5, only right without squeezing 4, only right with 0
+   48k -6.2 points lost, 95% -28.1 to +15.6, only right without squeezing 5, only right with 7
+
+Noise, not squeezed with another seed, 16k: +6.2 points lost, 95% -9.4 to +28.1, only right without squeezing 3, only right with 1
+
+Lost by our own fault: 0 | thinking in an answer: 0 | hours 0.66
+Money, at most 2.50: 1.49 go

@@ -1,0 +1,183 @@
+Qwen3 8B: 47 answers read by both, the readers differed on 0. Against the rule as fixed: 11 from right to wrong, 0 from wrong to right. Against the repaired program: 0 and 0
+Gemma 4 26B: 9 answers read by both, the readers differed on 0. Against the rule as fixed: 1 from right to wrong, 0 from wrong to right. Against the repaired program: 0 and 0
+Qwen 3.6 35B: 1 answers read by both, the readers differed on 0. Against the rule as fixed: 0 from right to wrong, 0 from wrong to right. Against the repaired program: 0 and 0
+REPAIRED MARKING, the main result
+
+=== Qwen3 8B ===
+Section 4: first block, not squeezed, chains right 8 of 32: 20% or more, chains go on
+Taken out, refused by the server at all three sizes: 0
+q8    all   560 of 560 | right not squeezed 405, squeezed 398 | won 7, lost 14 | -1.2 points, range -3.5 to +1.0 | SAFE TO 5 POINTS
+q8    tool  430 of 430 | right not squeezed 365, squeezed 364 | won 1, lost 2 | -0.2 points, range -1.2 to +0.8 
+q8    chain 130 of 130 | right not squeezed 40, squeezed 34 | won 6, lost 12 | -4.6 points, range -11.1 to +2.0 
+q4    all   560 of 560 | right not squeezed 405, squeezed 393 | won 31, lost 43 | -2.1 points, range -6.2 to +1.9 | NOT CLEAR
+q4    tool  430 of 430 | right not squeezed 365, squeezed 357 | won 8, lost 16 | -1.9 points, range -4.2 to +0.5 
+q4    chain 130 of 130 | right not squeezed 40, squeezed 36 | won 23, lost 27 | -3.1 points, range -13.7 to +7.7 
+noise all   100 of 100 | right not squeezed 74, other batch size 70 | won 2, lost 6 | -4.0 points, range -10.0 to +2.1 
+noise tool  77 of 77 | right not squeezed 66, other batch size 65 | won 0, lost 1 | -1.3 points, range -5.6 to +3.0 
+noise chain 23 of 23 | right not squeezed 8, other batch size 5 | won 2, lost 5 | -13.0 points, range -35.0 to +11.0 
+tool not squeezed: 85%, good
+chain not squeezed: 31%, good
+f16   tool  365 of 430 {'ok': 422, 'no final answer': 8} | badly formed calls, error 500: 0 | seconds each 2.67
+f16   chain 40 of 130 {'ok': 125, 'cut off': 5} | badly formed calls, error 500: 0 | seconds each 15.44
+q8    tool  364 of 430 {'ok': 422, 'no final answer': 8} | badly formed calls, error 500: 0 | seconds each 2.76
+q8    chain 34 of 130 {'ok': 125, 'cut off': 5} | badly formed calls, error 500: 0 | seconds each 15.03
+q4    tool  357 of 430 {'ok': 422, 'no final answer': 8} | badly formed calls, error 500: 0 | seconds each 2.73
+q4    chain 36 of 130 {'ok': 124, 'cut off': 5, 'looping': 1} | badly formed calls, error 500: 0 | seconds each 14.43
+noise tool  65 of 77 {'ok': 75, 'no final answer': 2} | badly formed calls, error 500: 0 | seconds each 3.07
+noise chain 5 of 23 {'ok': 23} | badly formed calls, error 500: 0 | seconds each 15.86
+q8 tool calls by source (asked, right not squeezed, right squeezed), described only: {'live multiple': [230, 182, 181], 'multiple': [200, 183, 183]}
+q8 tool calls by position (asked, right not squeezed, right squeezed), described only: {'end': [142, 122, 121], 'middle': [144, 123, 124], 'start': [144, 120, 119]}
+q4 tool calls by source (asked, right not squeezed, right squeezed), described only: {'live multiple': [230, 182, 174], 'multiple': [200, 183, 183]}
+q4 tool calls by position (asked, right not squeezed, right squeezed), described only: {'end': [142, 122, 118], 'middle': [144, 123, 122], 'start': [144, 120, 117]}
+
+=== Gemma 4 26B ===
+Taken out, refused by the server at all three sizes: 0
+q8    all   560 of 560 | right not squeezed 484, squeezed 492 | won 19, lost 11 | +1.4 points, range -1.2 to +4.1 | SAFE TO 5 POINTS
+q8    tool  430 of 430 | right not squeezed 382, squeezed 381 | won 0, lost 1 | -0.2 points, range -1.0 to +0.6 
+q8    chain 130 of 130 | right not squeezed 102, squeezed 111 | won 19, lost 10 | +6.9 points, range -1.4 to +15.0 
+q4    all   560 of 560 | right not squeezed 484, squeezed 487 | won 16, lost 13 | +0.5 points, range -2.1 to +3.1 | SAFE TO 5 POINTS
+q4    tool  430 of 430 | right not squeezed 382, squeezed 380 | won 2, lost 4 | -0.5 points, range -1.7 to +0.8 
+q4    chain 130 of 130 | right not squeezed 102, squeezed 107 | won 14, lost 9 | +3.8 points, range -3.6 to +11.2 
+noise all   100 of 100 | right not squeezed 88, other batch size 89 | won 3, lost 2 | +1.0 points, range -4.1 to +6.1 
+noise tool  77 of 77 | right not squeezed 72, other batch size 71 | won 0, lost 1 | -1.3 points, range -5.6 to +3.0 
+noise chain 23 of 23 | right not squeezed 16, other batch size 18 | won 3, lost 1 | +8.7 points, range -10.9 to +26.9 
+tool not squeezed: 89%, good
+chain not squeezed: 78%, good
+f16   tool  382 of 430 {'ok': 423, 'no final answer': 7} | badly formed calls, error 500: 0 | seconds each 1.9
+f16   chain 102 of 130 {'ok': 129, 'cut off': 1} | badly formed calls, error 500: 0 | seconds each 7.49
+q8    tool  381 of 430 {'ok': 424, 'no final answer': 6} | badly formed calls, error 500: 0 | seconds each 1.98
+q8    chain 111 of 130 {'ok': 126, 'cut off': 3, 'looping': 1} | badly formed calls, error 500: 0 | seconds each 8.19
+q4    tool  380 of 430 {'ok': 421, 'no final answer': 9} | badly formed calls, error 500: 0 | seconds each 1.97
+q4    chain 107 of 130 {'ok': 129, 'cut off': 1} | badly formed calls, error 500: 0 | seconds each 7.81
+noise tool  71 of 77 {'ok': 77} | badly formed calls, error 500: 0 | seconds each 2.57
+noise chain 18 of 23 {'ok': 23} | badly formed calls, error 500: 0 | seconds each 8.18
+q8 tool calls by source (asked, right not squeezed, right squeezed), described only: {'live multiple': [230, 197, 197], 'multiple': [200, 185, 184]}
+q8 tool calls by position (asked, right not squeezed, right squeezed), described only: {'end': [142, 121, 121], 'middle': [144, 130, 129], 'start': [144, 131, 131]}
+q4 tool calls by source (asked, right not squeezed, right squeezed), described only: {'live multiple': [230, 197, 196], 'multiple': [200, 185, 184]}
+q4 tool calls by position (asked, right not squeezed, right squeezed), described only: {'end': [142, 121, 120], 'middle': [144, 130, 129], 'start': [144, 131, 131]}
+
+=== Qwen 3.6 35B ===
+Taken out, refused by the server at all three sizes: 0
+q8    all   560 of 560 | right not squeezed 493, squeezed 498 | won 11, lost 6 | +0.9 points, range -1.2 to +2.9 | SAFE TO 5 POINTS
+q8    tool  430 of 430 | right not squeezed 370, squeezed 377 | won 9, lost 2 | +1.6 points, range -0.0 to +3.2 
+q8    chain 130 of 130 | right not squeezed 123, squeezed 121 | won 2, lost 4 | -1.5 points, range -5.7 to +2.7 
+q4    all   560 of 560 | right not squeezed 493, squeezed 503 | won 17, lost 7 | +1.8 points, range -0.7 to +4.3 | SAFE TO 5 POINTS
+q4    tool  430 of 430 | right not squeezed 370, squeezed 376 | won 11, lost 5 | +1.4 points, range -0.6 to +3.4 
+q4    chain 130 of 130 | right not squeezed 123, squeezed 127 | won 6, lost 2 | +3.1 points, range -1.6 to +7.7 
+noise all   100 of 100 | right not squeezed 90, other batch size 92 | won 2, lost 0 | +2.0 points, range -1.9 to +5.8 
+noise tool  77 of 77 | right not squeezed 68, other batch size 69 | won 1, lost 0 | +1.3 points, range -3.0 to +5.6 
+noise chain 23 of 23 | right not squeezed 22, other batch size 23 | won 1, lost 0 | +4.3 points, range -9.5 to +17.5 
+tool not squeezed: 86%, good
+chain not squeezed: 95%, good
+f16   tool  370 of 430 {'no final answer': 15, 'ok': 415} | badly formed calls, error 500: 0 | seconds each 2.39
+f16   chain 123 of 130 {'ok': 129, 'cut off': 1} | badly formed calls, error 500: 0 | seconds each 5.98
+q8    tool  377 of 430 {'no final answer': 11, 'ok': 419} | badly formed calls, error 500: 0 | seconds each 2.41
+q8    chain 121 of 130 {'ok': 128, 'cut off': 2} | badly formed calls, error 500: 0 | seconds each 6.24
+q4    tool  376 of 430 {'no final answer': 13, 'ok': 417} | badly formed calls, error 500: 0 | seconds each 2.41
+q4    chain 127 of 130 {'ok': 129, 'cut off': 1} | badly formed calls, error 500: 0 | seconds each 5.76
+noise tool  69 of 77 {'ok': 76, 'no final answer': 1} | badly formed calls, error 500: 0 | seconds each 3.37
+noise chain 23 of 23 {'ok': 23} | badly formed calls, error 500: 0 | seconds each 7.79
+q8 tool calls by source (asked, right not squeezed, right squeezed), described only: {'live multiple': [230, 190, 195], 'multiple': [200, 180, 182]}
+q8 tool calls by position (asked, right not squeezed, right squeezed), described only: {'end': [142, 119, 121], 'middle': [144, 125, 126], 'start': [144, 126, 130]}
+q4 tool calls by source (asked, right not squeezed, right squeezed), described only: {'live multiple': [230, 190, 192], 'multiple': [200, 180, 184]}
+q4 tool calls by position (asked, right not squeezed, right squeezed), described only: {'end': [142, 119, 122], 'middle': [144, 125, 124], 'start': [144, 126, 130]}
+
+=== Gaps between two models, extra, 95% range. Named only if zero is outside ===
+q8 Qwen3 8B minus Gemma 4 26B on 560 questions: -2.7 points, range -5.3 to -0.1 | clear
+q8 Qwen3 8B minus Qwen 3.6 35B on 560 questions: -2.1 points, range -4.2 to -0.1 | clear
+q8 Gemma 4 26B minus Qwen 3.6 35B on 560 questions: +0.5 points, range -1.9 to +2.9 | not clear
+q4 Qwen3 8B minus Gemma 4 26B on 560 questions: -2.7 points, range -6.3 to +1.0 | not clear
+q4 Qwen3 8B minus Qwen 3.6 35B on 560 questions: -3.9 points, range -7.4 to -0.4 | clear
+q4 Gemma 4 26B minus Qwen 3.6 35B on 560 questions: -1.2 points, range -3.9 to +1.4 | not clear
+
+=== Faults ===
+To be asked again, lost by our own fault: 0
+Answers with thinking in them, 0 wanted: 0
+Answers that reused an old cache, 0 wanted: 0
+
+=== Memory, MiB ===
+model, places, size: model + cache + fixed state + working space + rotation table on the card | all the card says
+gemma-1 131072 f16 16147 + 2860 + 0 + 273 + 0 | 19777 MiB
+gemma-1 131072 q4 16147 + 804 + 0 + 721 + 12 | 18187 MiB
+gemma-1 131072 q8 16147 + 1519 + 0 + 721 + 12 | 18901 MiB
+gemma-1 32768 f16 16147 + 940 + 0 + 177 + 0 | 17759 MiB
+gemma-1 32768 q4 16147 + 264 + 0 + 241 + 12 | 17165 MiB
+gemma-1 32768 q8 16147 + 499 + 0 + 241 + 12 | 17399 MiB
+qwen3-1 32768 f16 5922 + 4608 + 0 + 136 + 0 | 11157 MiB
+qwen3-1 32768 q4 5922 + 1296 + 0 + 216 + 3 | 7931 MiB
+qwen3-1 32768 q8 5922 + 2448 + 0 + 216 + 3 | 9083 MiB
+qwen3-1 40960 f16 5922 + 5760 + 0 + 144 + 0 | 12317 MiB
+qwen3-1 40960 q4 5922 + 1620 + 0 + 256 + 3 | 8295 MiB
+qwen3-1 40960 q8 5922 + 3060 + 0 + 256 + 3 | 9735 MiB
+qwen3-1 8192 f16 5922 + 1152 + 0 + 112 + 0 | 7677 MiB
+qwen3-1 8192 q4 5922 + 324 + 0 + 120 + 3 | 6863 MiB
+qwen3-1 8192 q8 5922 + 612 + 0 + 120 + 3 | 7151 MiB
+qwen36-1 131072 f16 20583 + 2560 + 63 + 240 + 0 | 23952 MiB
+qwen36-1 131072 q4 20583 + 720 + 63 + 444 + 3 | 22320 MiB
+qwen36-1 131072 q8 20583 + 1360 + 63 + 444 + 3 | 22960 MiB
+qwen36-1 32768 f16 20583 + 640 + 63 + 144 + 0 | 21936 MiB
+qwen36-1 32768 q4 20583 + 180 + 63 + 156 + 3 | 21492 MiB
+qwen36-1 32768 q8 20583 + 340 + 63 + 156 + 3 | 21652 MiB
+
+=== Money ===
+Main run so far 14.85 of at most 17.50
+
+=== Qwen3 8B, the ways of marking side by side. 'hand' is the main result ===
+q8    all   hand      not squeezed 405, then 398 of 560 | won 7, lost 14 | -1.2 points, range -3.5 to +1.0 | SAFE TO 5 POINTS
+q8    all   program   not squeezed 405, then 398 of 560 | won 7, lost 14 | -1.2 points, range -3.5 to +1.0 | SAFE TO 5 POINTS
+q8    all   as fixed  not squeezed 408, then 403 of 560 | won 10, lost 15 | -0.9 points, range -3.3 to +1.5 | SAFE TO 5 POINTS
+q8    chain hand      not squeezed 40, then 34 of 130 | won 6, lost 12 | -4.6 points, range -11.1 to +2.0 
+q8    chain program   not squeezed 40, then 34 of 130 | won 6, lost 12 | -4.6 points, range -11.1 to +2.0 
+q8    chain as fixed  not squeezed 43, then 39 of 130 | won 9, lost 13 | -3.1 points, range -10.3 to +4.2 
+q4    all   hand      not squeezed 405, then 393 of 560 | won 31, lost 43 | -2.1 points, range -6.2 to +1.9 | NOT CLEAR
+q4    all   program   not squeezed 405, then 393 of 560 | won 31, lost 43 | -2.1 points, range -6.2 to +1.9 | NOT CLEAR
+q4    all   as fixed  not squeezed 408, then 394 of 560 | won 31, lost 45 | -2.5 points, range -6.6 to +1.6 | NOT CLEAR
+q4    chain hand      not squeezed 40, then 36 of 130 | won 23, lost 27 | -3.1 points, range -13.7 to +7.7 
+q4    chain program   not squeezed 40, then 36 of 130 | won 23, lost 27 | -3.1 points, range -13.7 to +7.7 
+q4    chain as fixed  not squeezed 43, then 37 of 130 | won 23, lost 29 | -4.6 points, range -15.4 to +6.3 
+noise all   hand      not squeezed 74, then 70 of 100 | won 2, lost 6 | -4.0 points, range -10.0 to +2.1 
+noise all   program   not squeezed 74, then 70 of 100 | won 2, lost 6 | -4.0 points, range -10.0 to +2.1 
+noise all   as fixed  not squeezed 75, then 72 of 100 | won 3, lost 6 | -3.0 points, range -9.3 to +3.4 
+noise chain hand      not squeezed 8, then 5 of 23 | won 2, lost 5 | -13.0 points, range -35.0 to +11.0 
+noise chain program   not squeezed 8, then 5 of 23 | won 2, lost 5 | -13.0 points, range -35.0 to +11.0 
+noise chain as fixed  not squeezed 9, then 7 of 23 | won 3, lost 5 | -8.7 points, range -32.6 to +16.6 
+
+=== Gemma 4 26B, the ways of marking side by side. 'hand' is the main result ===
+q8    all   hand      not squeezed 484, then 492 of 560 | won 19, lost 11 | +1.4 points, range -1.2 to +4.1 | SAFE TO 5 POINTS
+q8    all   program   not squeezed 484, then 492 of 560 | won 19, lost 11 | +1.4 points, range -1.2 to +4.1 | SAFE TO 5 POINTS
+q8    all   as fixed  not squeezed 485, then 492 of 560 | won 18, lost 11 | +1.2 points, range -1.4 to +3.9 | SAFE TO 5 POINTS
+q8    chain hand      not squeezed 102, then 111 of 130 | won 19, lost 10 | +6.9 points, range -1.4 to +15.0 
+q8    chain program   not squeezed 102, then 111 of 130 | won 19, lost 10 | +6.9 points, range -1.4 to +15.0 
+q8    chain as fixed  not squeezed 103, then 111 of 130 | won 18, lost 10 | +6.2 points, range -2.0 to +14.1 
+q4    all   hand      not squeezed 484, then 487 of 560 | won 16, lost 13 | +0.5 points, range -2.1 to +3.1 | SAFE TO 5 POINTS
+q4    all   program   not squeezed 484, then 487 of 560 | won 16, lost 13 | +0.5 points, range -2.1 to +3.1 | SAFE TO 5 POINTS
+q4    all   as fixed  not squeezed 485, then 487 of 560 | won 15, lost 13 | +0.4 points, range -2.2 to +2.9 | SAFE TO 5 POINTS
+q4    chain hand      not squeezed 102, then 107 of 130 | won 14, lost 9 | +3.8 points, range -3.6 to +11.2 
+q4    chain program   not squeezed 102, then 107 of 130 | won 14, lost 9 | +3.8 points, range -3.6 to +11.2 
+q4    chain as fixed  not squeezed 103, then 107 of 130 | won 13, lost 9 | +3.1 points, range -4.2 to +10.3 
+noise all   hand      not squeezed 88, then 89 of 100 | won 3, lost 2 | +1.0 points, range -4.1 to +6.1 
+noise all   program   not squeezed 88, then 89 of 100 | won 3, lost 2 | +1.0 points, range -4.1 to +6.1 
+noise all   as fixed  not squeezed 88, then 89 of 100 | won 3, lost 2 | +1.0 points, range -4.1 to +6.1 
+noise chain hand      not squeezed 16, then 18 of 23 | won 3, lost 1 | +8.7 points, range -10.9 to +26.9 
+noise chain program   not squeezed 16, then 18 of 23 | won 3, lost 1 | +8.7 points, range -10.9 to +26.9 
+noise chain as fixed  not squeezed 16, then 18 of 23 | won 3, lost 1 | +8.7 points, range -10.9 to +26.9 
+
+=== Qwen 3.6 35B, the ways of marking side by side. 'hand' is the main result ===
+q8    all   hand      not squeezed 493, then 498 of 560 | won 11, lost 6 | +0.9 points, range -1.2 to +2.9 | SAFE TO 5 POINTS
+q8    all   program   not squeezed 493, then 498 of 560 | won 11, lost 6 | +0.9 points, range -1.2 to +2.9 | SAFE TO 5 POINTS
+q8    all   as fixed  not squeezed 493, then 498 of 560 | won 11, lost 6 | +0.9 points, range -1.2 to +2.9 | SAFE TO 5 POINTS
+q8    chain hand      not squeezed 123, then 121 of 130 | won 2, lost 4 | -1.5 points, range -5.7 to +2.7 
+q8    chain program   not squeezed 123, then 121 of 130 | won 2, lost 4 | -1.5 points, range -5.7 to +2.7 
+q8    chain as fixed  not squeezed 123, then 121 of 130 | won 2, lost 4 | -1.5 points, range -5.7 to +2.7 
+q4    all   hand      not squeezed 493, then 503 of 560 | won 17, lost 7 | +1.8 points, range -0.7 to +4.3 | SAFE TO 5 POINTS
+q4    all   program   not squeezed 493, then 503 of 560 | won 17, lost 7 | +1.8 points, range -0.7 to +4.3 | SAFE TO 5 POINTS
+q4    all   as fixed  not squeezed 493, then 503 of 560 | won 17, lost 7 | +1.8 points, range -0.7 to +4.3 | SAFE TO 5 POINTS
+q4    chain hand      not squeezed 123, then 127 of 130 | won 6, lost 2 | +3.1 points, range -1.6 to +7.7 
+q4    chain program   not squeezed 123, then 127 of 130 | won 6, lost 2 | +3.1 points, range -1.6 to +7.7 
+q4    chain as fixed  not squeezed 123, then 127 of 130 | won 6, lost 2 | +3.1 points, range -1.6 to +7.7 
+noise all   hand      not squeezed 90, then 92 of 100 | won 2, lost 0 | +2.0 points, range -1.9 to +5.8 
+noise all   program   not squeezed 90, then 92 of 100 | won 2, lost 0 | +2.0 points, range -1.9 to +5.8 
+noise all   as fixed  not squeezed 90, then 92 of 100 | won 2, lost 0 | +2.0 points, range -1.9 to +5.8 
+noise chain hand      not squeezed 22, then 23 of 23 | won 1, lost 0 | +4.3 points, range -9.5 to +17.5 
+noise chain program   not squeezed 22, then 23 of 23 | won 1, lost 0 | +4.3 points, range -9.5 to +17.5 
+noise chain as fixed  not squeezed 22, then 23 of 23 | won 1, lost 0 | +4.3 points, range -9.5 to +17.5 

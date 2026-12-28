@@ -1,0 +1,53 @@
+gemma chain 5 of 6 | {'ok': 6} | wrote up to 764 | seconds each 7.8
+gemma oolong 26 of 59 | {'ok': 42, 'cut off': 17} | wrote up to 128 | seconds each 1.8
+gemma code4 15 of 15 | {'ok': 15} | wrote up to 311 | seconds each 6.2
+gemma code8 15 of 15 | {'ok': 15} | wrote up to 608 | seconds each 8.7
+gemma code16 15 of 15 | {'ok': 15} | wrote up to 1178 | seconds each 13.5
+qwen36 chain 6 of 6 | {'ok': 6} | wrote up to 858 | seconds each 7.4
+qwen36 oolong 38 of 59 | {'ok': 56, 'wrong form': 1, 'cut off': 2} | wrote up to 128 | seconds each 1.7
+qwen36 code4 15 of 15 | {'ok': 15} | wrote up to 323 | seconds each 5.9
+qwen36 code8 15 of 15 | {'ok': 15} | wrote up to 611 | seconds each 7.8
+qwen36 code16 13 of 13 | {'ok': 13} | wrote up to 1177 | seconds each 11.8
+
+--- Rules ---
+OUT        gemma: counting, at least 35 of 59 (guessing gives 22.9): 26 of 59
+go         qwen36: counting, at least 35 of 59 (guessing gives 22.9): 38 of 59
+GOES       Counting: 
+go         gemma: chains still cut off at 1,024, at most 1 of 6: 0 of 6
+go         qwen36: chains still cut off at 1,024, at most 1 of 6: 0 of 6
+too easy   gemma: code4, 3 to 14 of 15: 15 of 15
+too easy   qwen36: code4, 3 to 14 of 15: 15 of 15
+too easy   gemma: code8, 3 to 14 of 15: 15 of 15
+too easy   qwen36: code8, 3 to 14 of 15: 15 of 15
+too easy   gemma: code16, 3 to 14 of 15: 15 of 15
+unfinished qwen36: code16, 3 to 14 of 15: 13 of 13
+unfinished Codes, the first level that is good for one model and too hard for none: none
+look       Answers lost by our own fault, 0: 0
+look       Answers with thinking in them, 0: 0
+look       Answers that reused an old cache, 0: 0
+look       Chains begin with the same text as in the trial, on another day and card: 12 of 12
+
+--- Card before the first question and after the last ---
+gemma memory at the start f16 17841 MiB
+gemma memory f16 17875 MiB
+gemma memory at the start f16 17841 MiB
+gemma memory f16 17875 MiB
+qwen36 memory at the start f16 22021 MiB
+qwen36 memory f16 22055 MiB
+qwen36 memory at the start f16 22021 MiB
+smoke memory at the start f16 
+
+--- Memory, MiB ---
+model, places, size: model + cache + fixed state + working space + rotation table on the card | all the card says
+gemma 8192 f16 16147 + 460 + 0 + 153 + 0 | 17253 MiB
+gemma 8192 q4 16147 + 129 + 0 + 153 + 12 | 16941 MiB
+gemma 8192 q8 16147 + 244 + 0 + 153 + 12 | 17055 MiB
+gemma 262144 f16 16147 + 5420 + 0 + 401 + 0 | 22463 MiB
+gemma 262144 q4 16147 + 1524 + 0 + 1361 + 12 | 19545 MiB
+gemma 262144 q8 16147 + 2879 + 0 + 1361 + 12 | 20899 MiB
+qwen36 8192 f16 20583 + 160 + 63 + 120 + 0 | 21433 MiB
+qwen36 8192 q4 20583 + 45 + 63 + 120 + 3 | 21323 MiB
+qwen36 8192 q8 20583 + 85 + 63 + 120 + 3 | 21363 MiB
+qwen36 262144 f16 20583 + 5120 + 63 + 368 + 0 | 26641 MiB
+qwen36 262144 q4 20583 + 1440 + 63 + 828 + 3 | 23425 MiB
+qwen36 262144 q8 20583 + 2720 + 63 + 828 + 3 | 24705 MiB

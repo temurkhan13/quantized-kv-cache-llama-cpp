@@ -1,0 +1,149 @@
+job, size, kind: right of all | what went wrong | read/s, written/s, seconds each, longest text read
+control f16 gsm : 88 of 100 | - | 10204, 87, 1.6, 849
+control f16again gsm : 16 of 20 | - | 10069, 86, 1.8, 842
+control q4 gsm : 0 of 100 | {'cut off': 49, 'looping': 49} | 9944, 85, 6.1, 849
+control q8 gsm : 91 of 100 | - | 9768, 85, 1.7, 849
+gemma f16 chain : 9 of 15 | {'cut off': 4} | 8779, 115, 6.4, 31339
+gemma f16 code : 15 of 15 | - | 8856, 116, 4.2, 31386
+gemma f16 oolong : 1 of 15 | {'cut off': 14} | 9197, 123, 5.7, 23066
+gemma f16 tool : 12 of 15 | - | 9299, 124, 1.9, 14067
+gemma q4 chain : 3 of 5 | {'cut off': 2} | 8500, 101, 7.8, 31338
+gemma q4 code : 5 of 5 | - | 8506, 102, 4.4, 31386
+gemma q4 oolong : 0 of 5 | {'cut off': 5} | 8815, 117, 5.9, 23066
+gemma q4 tool : 4 of 5 | - | 8973, 118, 1.9, 14034
+gemma q8 chain : 3 of 5 | {'cut off': 2} | 8411, 100, 7.3, 31338
+gemma q8 code : 5 of 5 | - | 8432, 101, 4.4, 31386
+gemma q8 oolong : 0 of 5 | {'cut off': 5} | 8675, 117, 5.9, 23066
+gemma q8 tool : 4 of 5 | - | 8855, 119, 2.0, 14034
+qwen3 f16 chain : 0 of 3 | {'cut off': 3} | 5949, 62, 13.3, 30102
+qwen3 f16 code : 3 of 3 | - | 6066, 63, 6.1, 30125
+qwen3 f16 oolong : 0 of 3 | {'cut off': 1} | 7368, 79, 6.2, 22609
+qwen3 f16 tool : 2 of 3 | - | 7498, 78, 2.6, 15591
+qwen3 q4 chain : 0 of 3 | {'cut off': 3} | 5635, 67, 13.0, 30102
+qwen3 q4 code : 3 of 3 | - | 5636, 67, 6.4, 30125
+qwen3 q4 oolong : 0 of 3 | {'looping': 1, 'cut off': 1} | 6792, 80, 7.0, 22609
+qwen3 q4 tool : 3 of 3 | - | 7031, 79, 2.9, 15591
+qwen36 f16 chain : 11 of 15 | {'cut off': 3} | 8472, 145, 5.7, 31348
+qwen36 f16 code : 15 of 15 | - | 8153, 146, 4.3, 30573
+qwen36 f16 oolong : 0 of 15 | {'cut off': 15} | 8209, 156, 5.1, 22700
+qwen36 f16 tool : 10 of 15 | - | 8138, 152, 2.4, 15699
+qwen36 q4 chain : 3 of 5 | {'cut off': 2} | 8414, 142, 6.1, 31347
+qwen36 q4 code : 5 of 5 | - | 8086, 140, 4.3, 30564
+qwen36 q4 oolong : 0 of 5 | {'cut off': 5} | 8089, 154, 5.0, 22700
+qwen36 q4 tool : 3 of 5 | - | 8082, 153, 2.4, 15699
+qwen36 q8 chain : 3 of 5 | {'cut off': 2} | 8376, 143, 6.1, 31347
+qwen36 q8 code : 5 of 5 | - | 8058, 144, 4.3, 30564
+qwen36 q8 oolong : 0 of 5 | {'cut off': 5} | 8049, 156, 5.0, 22700
+qwen36 q8 tool : 4 of 5 | - | 8052, 154, 2.4, 15699
+smoke f16 gsm : 2 of 2 | - | 186, 35, 1.5, 40
+smoke f16 smalltool : 1 of 2 | {'no final answer': 1} | 240, 34, 1.7, 253
+smoke q4 gsm : 0 of 2 | {'no final answer': 1, 'cut off': 1} | 196, 26, 10.8, 40
+smoke q4 smalltool : 0 of 2 | {'no final answer': 1, 'looping': 1} | 208, 25, 12.0, 253
+smoke q8 gsm : 2 of 2 | - | 178, 28, 1.6, 40
+smoke q8 smalltool : 2 of 2 | - | 215, 25, 2.1, 253
+smoke2 f16 cuttool : 0 of 8 | {'cut off': 8} | 206, 29, 1.6, 253
+smoke2 f16 gsm : 2 of 2 | - | 196, 29, 1.8, 40
+smoke2 f16 smalltool : 1 of 2 | {'no final answer': 1} | 206, 26, 2.1, 253
+smoke2 q8 cuttool : 0 of 8 | {'cut off': 8} | 211, 26, 1.6, 253
+smoke2 q8 gsm : 2 of 2 | - | 193, 28, 1.6, 40
+smoke2 q8 smalltool : 2 of 2 | - | 216, 28, 2.0, 253
+
+--- Rules ---
+go         Qwen2.5 7B unsqueezed, 70 of 100 or more: 88 of 100
+go         Qwen2.5 7B at 4 bit, under 20 of 100: 0 of 100
+look       Qwen2.5 7B at 8 bit, nobody has tested it: 91 of 100
+go         The same thing twice gives the same text, 20 of 20: 20 of 20
+change     gemma unsqueezed, oolong, 3 to 14 of 15: 1 of 15
+go         gemma unsqueezed, tool, 3 to 14 of 15: 12 of 15
+change     gemma unsqueezed, code, 3 to 14 of 15: 15 of 15
+go         gemma unsqueezed, chain, 3 to 14 of 15: 9 of 15
+           gemma: main run 2.21 hours, of these 0.20 for loading, 5.21 dollars
+change     qwen36 unsqueezed, oolong, 3 to 14 of 15: 0 of 15
+go         qwen36 unsqueezed, tool, 3 to 14 of 15: 10 of 15
+change     qwen36 unsqueezed, code, 3 to 14 of 15: 15 of 15
+go         qwen36 unsqueezed, chain, 3 to 14 of 15: 11 of 15
+           qwen36: main run 1.96 hours, of these 0.09 for loading, 4.62 dollars
+           qwen3: main run 2.75 hours, of these 0.06 for loading, 6.49 dollars
+go         Hours for the main run, 3 of 3 models, 9 or less: 6.92 h, 16.33 dollars
+go         Money, at most 25 dollars with the trial: 1.57 so far + 6.92 h x 2.36 = 17.90
+go         Answers lost by our own fault, 0: 0
+go         Answers with thinking in them, 0: 0
+go         Answers that reused an old cache, 0: 0
+control|note|1798340893.47|card NVIDIA L40S, 46068 MiB, 620.70.10
+control|note|1798340893.53|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+control|note|1798340916.33|start f16 [['2016.00', '36864', '28', 'f16', 'f16']] load 2.5
+control|note|1798341084.29|memory f16 9870 MiB
+control|note|1798341088.65|start q8 [['1071.00', '36864', '28', 'q8_0', 'q8_0']] load 1.5
+control|note|1798341262.88|memory q8 8942 MiB
+control|note|1798341267.61|start q4 [['567.00', '36864', '28', 'q4_0', 'q4_0']] load 2.0
+control|note|1798341876.75|memory q4 8438 MiB
+control|note|1798341879.60|start f16again [['2016.00', '36864', '28', 'f16', 'f16']] load 2.0
+control|note|1798341916.19|memory f16again 9870 MiB
+control|note|1798341921.95|skipped q4norot
+control|note|1798341921.98|end finished, 320 new answers in this run
+gemma|note|1798341974.19|card NVIDIA L40S, 46068 MiB, 620.70.10
+gemma|note|1798341974.46|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+gemma|note|1798342131.04|start f16 [['720.00', '36864', '5', 'f16', 'f16'], ['300.00', '1536', '25', 'f16', 'f16']] load 4.0
+gemma|note|1798342420.76|memory f16 17875 MiB
+gemma|note|1798342430.89|start q8 [['382.50', '36864', '5', 'q8_0', 'q8_0'], ['159.38', '1536', '25', 'q8_0', 'q8_0']] load 4.5
+gemma|note|1798342534.62|memory q8 17495 MiB
+gemma|note|1798342543.58|start q4 [['202.50', '36864', '5', 'q4_0', 'q4_0'], ['84.38', '1536', '25', 'q4_0', 'q4_0']] load 3.5
+gemma|note|1798342649.38|memory q4 17241 MiB
+gemma|note|1798342649.95|end finished, 100 new answers in this run
+qwen36|note|1798342765.34|card NVIDIA L40S, 46068 MiB, 620.70.10
+qwen36|note|1798342765.39|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+qwen36|note|1798342811.93|start f16 [['720.00', '36864', '10', 'f16', 'f16']] load 3.0
+qwen36|note|1798343076.13|memory f16 22051 MiB
+qwen36|note|1798343080.06|start q8 [['382.50', '36864', '10', 'q8_0', 'q8_0']] load 3.0
+qwen36|note|1798343169.27|memory q8 21739 MiB
+qwen36|note|1798343173.23|start q4 [['202.50', '36864', '10', 'q4_0', 'q4_0']] load 3.0
+qwen36|note|1798343262.57|memory q4 21559 MiB
+qwen36|note|1798343262.89|end finished, 100 new answers in this run
+qwen3|note|1798343405.49|card NVIDIA L40S, 46068 MiB, 620.70.10
+qwen3|note|1798343405.55|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+qwen3|note|1798343422.58|start f16 [['5184.00', '36864', '36', 'f16', 'f16']] load 2.0
+qwen3|note|1798343507.94|memory f16 11748 MiB
+qwen3|note|1798343510.58|start q4 [['1458.00', '36864', '36', 'q4_0', 'q4_0']] load 2.0
+qwen3|note|1798343599.22|memory q4 8124 MiB
+qwen3|note|1798343599.53|end finished, 24 new answers in this run
+smoke2|note|1798340435.47|card none
+smoke2|note|1798340435.56|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke2|note|1798340440.46|start f16 [['4032.00', '36864', '28', 'f16', 'f16']] load 2.5
+smoke2|note|1798340463.17|start q8 [['2142.00', '36864', '28', 'q8_0', 'q8_0']] load 1.5
+smoke2|note|1798340483.54|end finished, 24 new answers in this run
+smoke2|note|1798340746.86|card none
+smoke2|note|1798340746.95|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke2|note|1798340749.96|end finished, 0 new answers in this run
+smoke2|note|1798340761.06|card none
+smoke2|note|1798340761.21|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke2|note|1798340767.85|end finished, 0 new answers in this run
+smoke|note|1798339916.31|card none
+smoke|note|1798339916.40|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke|note|1798339921.14|start f16 [['4032.00', '36864', '28', 'f16', 'f16']] load 2.5
+smoke|note|1798339929.46|start q8 [['2142.00', '36864', '28', 'q8_0', 'q8_0']] load 1.5
+smoke|note|1798339938.31|start q4 [['1134.00', '36864', '28', 'q4_0', 'q4_0']] load 1.0
+smoke|note|1798339984.14|end finished, 12 new answers in this run
+smoke|note|1798340403.51|card none
+smoke|note|1798340403.59|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke|note|1798340406.10|end finished, 0 new answers in this run
+smoke|note|1798340527.60|card none
+smoke|note|1798340527.69|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke|note|1798340530.56|end finished, 0 new answers in this run
+smoke|note|1798340633.55|card none
+smoke|note|1798340633.62|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke|note|1798340635.90|end finished, 0 new answers in this run
+smoke|note|1798340792.28|card none
+smoke|note|1798340792.36|program version: 1.2.0-dev (build 13368, commit 7b923e60a)
+built with GNU 13.3.0 for Linux x86_64
+smoke|note|1798340794.76|end finished, 0 new answers in this run

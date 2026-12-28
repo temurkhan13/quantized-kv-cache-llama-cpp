@@ -1,0 +1,763 @@
+trial,model,cache,kind,question_id,right,state,tokens_written
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-1113,1,ok,51
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-1125,1,ok,110
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-1139,1,ok,183
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-1226,1,ok,198
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-217,1,ok,59
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-336,1,ok,107
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-397,1,ok,87
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-462,1,ok,48
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-510,0,ok,212
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-539,0,ok,119
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-587,1,ok,339
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-672,0,ok,79
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-682,1,ok,197
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-709,1,ok,284
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-720,1,ok,68
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-734,0,ok,186
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-876,1,ok,195
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-880,1,ok,91
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-936,1,ok,213
+first trial,Qwen2.5 7B,"16 bits, asked again",school maths,gsm-958,1,ok,124
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-100,1,ok,155
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1005,1,ok,161
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1007,1,ok,79
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1014,1,ok,239
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1029,0,ok,206
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1049,1,ok,87
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1050,1,ok,72
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1060,1,ok,96
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1080,1,ok,123
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1088,1,ok,257
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1113,1,ok,51
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1125,1,ok,110
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1139,1,ok,183
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1150,1,ok,50
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1153,1,ok,148
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1206,1,ok,142
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1219,1,ok,83
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1226,1,ok,198
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1235,1,ok,204
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1238,1,ok,124
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1241,1,ok,161
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1265,1,ok,122
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1272,1,ok,103
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1274,1,ok,124
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1275,1,ok,110
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1284,1,ok,119
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-1304,1,ok,79
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-14,1,ok,183
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-140,1,ok,95
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-157,0,ok,179
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-167,1,ok,208
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-19,1,ok,154
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-210,1,ok,238
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-211,1,ok,198
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-214,1,ok,303
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-217,1,ok,59
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-23,1,ok,60
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-268,1,ok,89
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-275,1,ok,192
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-281,1,ok,185
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-31,1,ok,138
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-336,1,ok,107
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-358,1,ok,116
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-367,1,ok,135
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-380,0,ok,250
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-387,1,ok,81
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-397,1,ok,87
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-423,0,ok,203
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-432,1,ok,84
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-438,1,ok,129
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-442,1,ok,178
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-448,1,ok,152
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-462,1,ok,48
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-469,1,ok,81
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-474,1,ok,136
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-503,1,ok,77
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-506,1,ok,120
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-507,1,ok,134
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-510,0,ok,212
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-519,1,ok,102
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-539,0,ok,119
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-55,1,ok,63
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-579,1,ok,31
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-587,1,ok,339
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-603,0,ok,182
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-612,1,ok,100
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-614,1,ok,114
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-626,1,ok,140
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-641,0,ok,146
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-670,1,ok,56
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-671,1,ok,121
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-672,0,ok,79
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-674,1,ok,104
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-682,1,ok,197
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-709,1,ok,284
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-720,1,ok,68
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-732,1,ok,127
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-733,1,ok,53
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-734,0,ok,186
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-758,1,ok,61
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-78,1,ok,274
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-789,1,ok,116
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-802,1,ok,240
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-834,1,ok,48
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-835,0,ok,162
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-846,1,ok,126
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-855,1,ok,198
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-865,1,ok,117
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-876,1,ok,195
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-880,1,ok,91
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-884,1,ok,70
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-899,1,ok,80
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-902,1,ok,58
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-927,1,ok,175
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-936,1,ok,213
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-958,1,ok,124
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-964,1,ok,107
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-977,1,ok,79
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-997,0,ok,86
+first trial,Qwen2.5 7B,16 bits,school maths,gsm-998,1,ok,107
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-100,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1005,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1007,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1014,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1029,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1049,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1050,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1060,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1080,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1088,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1113,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1125,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1139,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1150,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1153,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1206,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1219,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1226,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1235,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1238,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1241,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1265,0,ok,273
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1272,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1274,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1275,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1284,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-1304,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-14,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-140,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-157,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-167,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-19,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-210,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-211,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-214,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-217,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-23,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-268,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-275,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-281,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-31,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-336,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-358,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-367,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-380,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-387,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-397,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-423,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-432,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-438,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-442,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-448,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-462,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-469,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-474,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-503,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-506,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-507,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-510,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-519,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-539,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-55,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-579,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-587,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-603,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-612,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-614,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-626,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-641,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-670,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-671,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-672,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-674,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-682,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-709,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-720,0,ok,140
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-732,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-733,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-734,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-758,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-78,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-789,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-802,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-834,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-835,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-846,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-855,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-865,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-876,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-880,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-884,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-899,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-902,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-927,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-936,0,cut off,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-958,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-964,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-977,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-997,0,looping,512
+first trial,Qwen2.5 7B,4 bits,school maths,gsm-998,0,looping,512
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-100,1,ok,151
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1005,1,ok,161
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1007,1,ok,79
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1014,1,ok,206
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1029,0,ok,186
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1049,1,ok,87
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1050,1,ok,72
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1060,1,ok,96
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1080,1,ok,123
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1088,1,ok,256
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1113,1,ok,51
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1125,1,ok,99
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1139,1,ok,183
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1150,1,ok,50
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1153,1,ok,165
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1206,1,ok,142
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1219,1,ok,83
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1226,0,ok,267
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1235,1,ok,164
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1238,1,ok,120
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1241,1,ok,159
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1265,1,ok,131
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1272,1,ok,169
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1274,1,ok,124
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1275,1,ok,110
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1284,1,ok,116
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-1304,1,ok,79
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-14,1,ok,183
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-140,1,ok,95
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-157,0,ok,179
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-167,1,ok,208
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-19,1,ok,192
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-210,1,ok,305
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-211,1,ok,288
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-214,1,ok,303
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-217,1,ok,59
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-23,1,ok,60
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-268,1,ok,89
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-275,1,ok,192
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-281,1,ok,185
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-31,1,ok,138
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-336,1,ok,119
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-358,1,ok,116
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-367,1,ok,228
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-380,1,ok,140
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-387,1,ok,81
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-397,1,ok,81
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-423,1,ok,203
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-432,1,ok,81
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-438,1,ok,129
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-442,1,ok,178
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-448,1,ok,152
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-462,1,ok,48
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-469,1,ok,81
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-474,1,ok,138
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-503,1,ok,77
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-506,1,ok,120
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-507,1,ok,133
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-510,0,ok,193
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-519,1,ok,109
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-539,0,ok,134
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-55,1,ok,63
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-579,1,ok,31
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-587,1,ok,329
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-603,0,ok,182
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-612,1,ok,100
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-614,1,ok,110
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-626,1,ok,142
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-641,0,ok,146
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-670,1,ok,53
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-671,1,ok,121
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-672,1,ok,94
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-674,1,ok,105
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-682,1,ok,193
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-709,1,ok,284
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-720,1,ok,68
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-732,1,ok,129
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-733,1,ok,53
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-734,0,ok,186
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-758,1,ok,61
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-78,1,ok,218
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-789,1,ok,106
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-802,1,ok,240
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-834,1,ok,107
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-835,0,ok,200
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-846,1,ok,126
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-855,1,ok,218
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-865,1,ok,117
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-876,1,ok,195
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-880,1,ok,91
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-884,1,ok,70
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-899,1,ok,80
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-902,1,ok,58
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-927,1,ok,175
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-936,1,ok,207
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-958,1,ok,126
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-964,1,ok,107
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-977,1,ok,79
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-997,1,ok,109
+first trial,Qwen2.5 7B,8 bits,school maths,gsm-998,1,ok,107
+first trial,Gemma 4 26B,16 bits,chain,chain-t00,0,cut off,512
+first trial,Gemma 4 26B,16 bits,chain,chain-t01,0,cut off,512
+first trial,Gemma 4 26B,16 bits,chain,chain-t02,0,cut off,512
+first trial,Gemma 4 26B,16 bits,chain,chain-t03,1,ok,443
+first trial,Gemma 4 26B,16 bits,chain,chain-t04,1,ok,290
+first trial,Gemma 4 26B,16 bits,chain,chain-t05,1,ok,193
+first trial,Gemma 4 26B,16 bits,chain,chain-t06,1,ok,409
+first trial,Gemma 4 26B,16 bits,chain,chain-t07,1,ok,191
+first trial,Gemma 4 26B,16 bits,chain,chain-t08,1,ok,295
+first trial,Gemma 4 26B,16 bits,chain,chain-t09,0,cut off,512
+first trial,Gemma 4 26B,16 bits,chain,chain-t10,0,ok,167
+first trial,Gemma 4 26B,16 bits,chain,chain-t11,1,ok,235
+first trial,Gemma 4 26B,16 bits,chain,chain-t12,1,ok,309
+first trial,Gemma 4 26B,16 bits,chain,chain-t13,1,ok,196
+first trial,Gemma 4 26B,16 bits,chain,chain-t14,0,ok,109
+first trial,Gemma 4 26B,16 bits,find one code,code-t00,1,ok,70
+first trial,Gemma 4 26B,16 bits,find one code,code-t01,1,ok,73
+first trial,Gemma 4 26B,16 bits,find one code,code-t02,1,ok,72
+first trial,Gemma 4 26B,16 bits,find one code,code-t03,1,ok,73
+first trial,Gemma 4 26B,16 bits,find one code,code-t04,1,ok,73
+first trial,Gemma 4 26B,16 bits,find one code,code-t05,1,ok,75
+first trial,Gemma 4 26B,16 bits,find one code,code-t06,1,ok,73
+first trial,Gemma 4 26B,16 bits,find one code,code-t07,1,ok,72
+first trial,Gemma 4 26B,16 bits,find one code,code-t08,1,ok,77
+first trial,Gemma 4 26B,16 bits,find one code,code-t09,1,ok,73
+first trial,Gemma 4 26B,16 bits,find one code,code-t10,1,ok,75
+first trial,Gemma 4 26B,16 bits,find one code,code-t11,1,ok,74
+first trial,Gemma 4 26B,16 bits,find one code,code-t12,1,ok,70
+first trial,Gemma 4 26B,16 bits,find one code,code-t13,1,ok,71
+first trial,Gemma 4 26B,16 bits,find one code,code-t14,1,ok,76
+first trial,Gemma 4 26B,16 bits,counting,oolong-515050023,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-515050025,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-515050028,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-515050033,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-515050035,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-714070015,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-714070026,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-714070028,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-714070032,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-714070034,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-913090035,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-913090036,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-913090039,0,cut off,512
+first trial,Gemma 4 26B,16 bits,counting,oolong-913090044,1,ok,386
+first trial,Gemma 4 26B,16 bits,counting,oolong-913090049,0,cut off,512
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_1010-239-0,1,ok,24
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_1048-275-0,0,ok,32
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_222-96-0,1,ok,35
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_298-130-7,1,ok,40
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_313-132-3,1,ok,27
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_407-140-3,1,ok,34
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_432-141-21,1,ok,72
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_685-164-1,1,ok,28
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_718-165-5,0,ok,32
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_723-165-10,1,ok,34
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_732-167-3,1,ok,45
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_831-178-6,1,ok,25
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_837-178-12,0,ok,36
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_849-179-3,1,ok,35
+first trial,Gemma 4 26B,16 bits,tool call,tool-live_multiple_893-185-3,1,ok,33
+first trial,Gemma 4 26B,4 bits,chain,chain-t00,1,ok,240
+first trial,Gemma 4 26B,4 bits,chain,chain-t01,1,ok,479
+first trial,Gemma 4 26B,4 bits,chain,chain-t02,0,cut off,512
+first trial,Gemma 4 26B,4 bits,chain,chain-t03,0,cut off,512
+first trial,Gemma 4 26B,4 bits,chain,chain-t04,1,ok,321
+first trial,Gemma 4 26B,4 bits,find one code,code-t00,1,ok,70
+first trial,Gemma 4 26B,4 bits,find one code,code-t01,1,ok,73
+first trial,Gemma 4 26B,4 bits,find one code,code-t02,1,ok,72
+first trial,Gemma 4 26B,4 bits,find one code,code-t03,1,ok,73
+first trial,Gemma 4 26B,4 bits,find one code,code-t04,1,ok,73
+first trial,Gemma 4 26B,4 bits,counting,oolong-515050023,0,cut off,512
+first trial,Gemma 4 26B,4 bits,counting,oolong-714070015,0,cut off,512
+first trial,Gemma 4 26B,4 bits,counting,oolong-714070026,0,cut off,512
+first trial,Gemma 4 26B,4 bits,counting,oolong-913090035,0,cut off,512
+first trial,Gemma 4 26B,4 bits,counting,oolong-913090036,0,cut off,512
+first trial,Gemma 4 26B,4 bits,tool call,tool-live_multiple_1010-239-0,1,ok,24
+first trial,Gemma 4 26B,4 bits,tool call,tool-live_multiple_222-96-0,1,ok,35
+first trial,Gemma 4 26B,4 bits,tool call,tool-live_multiple_685-164-1,1,ok,28
+first trial,Gemma 4 26B,4 bits,tool call,tool-live_multiple_718-165-5,0,ok,32
+first trial,Gemma 4 26B,4 bits,tool call,tool-live_multiple_893-185-3,1,ok,33
+first trial,Gemma 4 26B,8 bits,chain,chain-t00,1,ok,216
+first trial,Gemma 4 26B,8 bits,chain,chain-t01,0,cut off,512
+first trial,Gemma 4 26B,8 bits,chain,chain-t02,0,cut off,512
+first trial,Gemma 4 26B,8 bits,chain,chain-t03,1,ok,238
+first trial,Gemma 4 26B,8 bits,chain,chain-t04,1,ok,289
+first trial,Gemma 4 26B,8 bits,find one code,code-t00,1,ok,70
+first trial,Gemma 4 26B,8 bits,find one code,code-t01,1,ok,73
+first trial,Gemma 4 26B,8 bits,find one code,code-t02,1,ok,72
+first trial,Gemma 4 26B,8 bits,find one code,code-t03,1,ok,73
+first trial,Gemma 4 26B,8 bits,find one code,code-t04,1,ok,73
+first trial,Gemma 4 26B,8 bits,counting,oolong-515050023,0,cut off,512
+first trial,Gemma 4 26B,8 bits,counting,oolong-714070015,0,cut off,512
+first trial,Gemma 4 26B,8 bits,counting,oolong-714070026,0,cut off,512
+first trial,Gemma 4 26B,8 bits,counting,oolong-913090035,0,cut off,512
+first trial,Gemma 4 26B,8 bits,counting,oolong-913090036,0,cut off,512
+first trial,Gemma 4 26B,8 bits,tool call,tool-live_multiple_1010-239-0,1,ok,24
+first trial,Gemma 4 26B,8 bits,tool call,tool-live_multiple_222-96-0,1,ok,35
+first trial,Gemma 4 26B,8 bits,tool call,tool-live_multiple_685-164-1,1,ok,28
+first trial,Gemma 4 26B,8 bits,tool call,tool-live_multiple_718-165-5,0,ok,32
+first trial,Gemma 4 26B,8 bits,tool call,tool-live_multiple_893-185-3,1,ok,33
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t00,1,ok,210
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t01,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t02,1,ok,203
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t03,1,ok,212
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t04,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t05,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t06,1,ok,215
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t07,0,ok,167
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t08,1,ok,206
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t09,1,ok,206
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t10,1,ok,492
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t11,1,ok,205
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t12,1,ok,208
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t13,1,ok,216
+first trial,Qwen 3.6 35B,16 bits,chain,chain-t14,1,ok,210
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t00,1,ok,69
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t01,1,ok,74
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t02,1,ok,73
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t03,1,ok,75
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t04,1,ok,73
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t05,1,ok,73
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t06,1,ok,77
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t07,1,ok,75
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t08,1,ok,80
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t09,1,ok,77
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t10,1,ok,77
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t11,1,ok,75
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t12,1,ok,70
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t13,1,ok,72
+first trial,Qwen 3.6 35B,16 bits,find one code,code-t14,1,ok,77
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-515050023,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-515050025,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-515050028,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-515050033,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-515050035,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-714070015,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-714070026,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-714070028,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-714070032,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-714070034,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-913090035,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-913090036,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-913090039,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-913090044,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,counting,oolong-913090049,0,cut off,512
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_1010-239-0,1,ok,47
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_1048-275-0,0,ok,69
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_222-96-0,1,ok,61
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_298-130-7,1,ok,63
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_313-132-3,1,ok,60
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_407-140-3,0,ok,67
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_432-141-21,1,ok,106
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_685-164-1,1,ok,47
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_718-165-5,0,ok,80
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_723-165-10,0,ok,64
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_732-167-3,1,ok,77
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_831-178-6,1,ok,71
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_837-178-12,0,ok,70
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_849-179-3,1,ok,75
+first trial,Qwen 3.6 35B,16 bits,tool call,tool-live_multiple_893-185-3,1,ok,58
+first trial,Qwen 3.6 35B,4 bits,chain,chain-t00,1,ok,210
+first trial,Qwen 3.6 35B,4 bits,chain,chain-t01,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,chain,chain-t02,1,ok,203
+first trial,Qwen 3.6 35B,4 bits,chain,chain-t03,1,ok,212
+first trial,Qwen 3.6 35B,4 bits,chain,chain-t04,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,find one code,code-t00,1,ok,69
+first trial,Qwen 3.6 35B,4 bits,find one code,code-t01,1,ok,74
+first trial,Qwen 3.6 35B,4 bits,find one code,code-t02,1,ok,73
+first trial,Qwen 3.6 35B,4 bits,find one code,code-t03,1,ok,75
+first trial,Qwen 3.6 35B,4 bits,find one code,code-t04,1,ok,73
+first trial,Qwen 3.6 35B,4 bits,counting,oolong-515050023,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,counting,oolong-714070015,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,counting,oolong-714070026,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,counting,oolong-913090035,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,counting,oolong-913090036,0,cut off,512
+first trial,Qwen 3.6 35B,4 bits,tool call,tool-live_multiple_1010-239-0,0,ok,51
+first trial,Qwen 3.6 35B,4 bits,tool call,tool-live_multiple_222-96-0,1,ok,61
+first trial,Qwen 3.6 35B,4 bits,tool call,tool-live_multiple_685-164-1,1,ok,47
+first trial,Qwen 3.6 35B,4 bits,tool call,tool-live_multiple_718-165-5,0,ok,80
+first trial,Qwen 3.6 35B,4 bits,tool call,tool-live_multiple_893-185-3,1,ok,58
+first trial,Qwen 3.6 35B,8 bits,chain,chain-t00,1,ok,210
+first trial,Qwen 3.6 35B,8 bits,chain,chain-t01,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,chain,chain-t02,1,ok,203
+first trial,Qwen 3.6 35B,8 bits,chain,chain-t03,1,ok,212
+first trial,Qwen 3.6 35B,8 bits,chain,chain-t04,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,find one code,code-t00,1,ok,69
+first trial,Qwen 3.6 35B,8 bits,find one code,code-t01,1,ok,74
+first trial,Qwen 3.6 35B,8 bits,find one code,code-t02,1,ok,73
+first trial,Qwen 3.6 35B,8 bits,find one code,code-t03,1,ok,75
+first trial,Qwen 3.6 35B,8 bits,find one code,code-t04,1,ok,73
+first trial,Qwen 3.6 35B,8 bits,counting,oolong-515050023,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,counting,oolong-714070015,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,counting,oolong-714070026,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,counting,oolong-913090035,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,counting,oolong-913090036,0,cut off,512
+first trial,Qwen 3.6 35B,8 bits,tool call,tool-live_multiple_1010-239-0,1,ok,48
+first trial,Qwen 3.6 35B,8 bits,tool call,tool-live_multiple_222-96-0,1,ok,61
+first trial,Qwen 3.6 35B,8 bits,tool call,tool-live_multiple_685-164-1,1,ok,47
+first trial,Qwen 3.6 35B,8 bits,tool call,tool-live_multiple_718-165-5,0,ok,80
+first trial,Qwen 3.6 35B,8 bits,tool call,tool-live_multiple_893-185-3,1,ok,58
+first trial,Qwen3 8B,16 bits,chain,chain-t00,0,cut off,512
+first trial,Qwen3 8B,16 bits,chain,chain-t01,0,cut off,512
+first trial,Qwen3 8B,16 bits,chain,chain-t02,0,cut off,512
+first trial,Qwen3 8B,16 bits,find one code,code-t00,1,ok,70
+first trial,Qwen3 8B,16 bits,find one code,code-t01,1,ok,73
+first trial,Qwen3 8B,16 bits,find one code,code-t02,1,ok,77
+first trial,Qwen3 8B,16 bits,counting,oolong-515050023,0,ok,284
+first trial,Qwen3 8B,16 bits,counting,oolong-714070015,0,ok,210
+first trial,Qwen3 8B,16 bits,counting,oolong-913090035,0,cut off,512
+first trial,Qwen3 8B,16 bits,tool call,tool-live_multiple_685-164-1,1,ok,34
+first trial,Qwen3 8B,16 bits,tool call,tool-live_multiple_718-165-5,0,ok,37
+first trial,Qwen3 8B,16 bits,tool call,tool-live_multiple_893-185-3,1,ok,45
+first trial,Qwen3 8B,4 bits,chain,chain-t00,0,cut off,512
+first trial,Qwen3 8B,4 bits,chain,chain-t01,0,cut off,512
+first trial,Qwen3 8B,4 bits,chain,chain-t02,0,cut off,512
+first trial,Qwen3 8B,4 bits,find one code,code-t00,1,ok,68
+first trial,Qwen3 8B,4 bits,find one code,code-t01,1,ok,73
+first trial,Qwen3 8B,4 bits,find one code,code-t02,1,ok,72
+first trial,Qwen3 8B,4 bits,counting,oolong-515050023,0,looping,512
+first trial,Qwen3 8B,4 bits,counting,oolong-714070015,0,ok,136
+first trial,Qwen3 8B,4 bits,counting,oolong-913090035,0,cut off,512
+first trial,Qwen3 8B,4 bits,tool call,tool-live_multiple_685-164-1,1,ok,34
+first trial,Qwen3 8B,4 bits,tool call,tool-live_multiple_718-165-5,1,ok,72
+first trial,Qwen3 8B,4 bits,tool call,tool-live_multiple_893-185-3,1,ok,45
+second trial,Gemma 4 26B,16 bits,chain,chain-t00,1,ok,764
+second trial,Gemma 4 26B,16 bits,chain,chain-t01,1,ok,514
+second trial,Gemma 4 26B,16 bits,chain,chain-t02,1,ok,700
+second trial,Gemma 4 26B,16 bits,chain,chain-t04,1,ok,290
+second trial,Gemma 4 26B,16 bits,chain,chain-t05,1,ok,193
+second trial,Gemma 4 26B,16 bits,chain,chain-t09,0,ok,527
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r00,1,ok,1163
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r01,1,ok,1174
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r02,1,ok,1151
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r03,1,ok,1163
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r04,1,ok,1178
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r05,1,ok,1175
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r06,1,ok,1152
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r07,1,ok,1164
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r08,1,ok,1168
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r09,1,ok,1170
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r10,1,ok,1164
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r11,1,ok,1146
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r12,1,ok,1143
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r13,1,ok,1162
+second trial,Gemma 4 26B,16 bits,find 16 codes,code16-r14,1,ok,1164
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r00,1,ok,304
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r01,1,ok,310
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r02,1,ok,311
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r03,1,ok,298
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r04,1,ok,311
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r05,1,ok,302
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r06,1,ok,305
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r07,1,ok,311
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r08,1,ok,302
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r09,1,ok,306
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r10,1,ok,297
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r11,1,ok,305
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r12,1,ok,301
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r13,1,ok,303
+second trial,Gemma 4 26B,16 bits,find 4 codes,code4-r14,1,ok,304
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r00,1,ok,591
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r01,1,ok,581
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r02,1,ok,587
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r03,1,ok,608
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r04,1,ok,603
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r05,1,ok,592
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r06,1,ok,592
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r07,1,ok,578
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r08,1,ok,577
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r09,1,ok,588
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r10,1,ok,583
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r11,1,ok,594
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r12,1,ok,585
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r13,1,ok,584
+second trial,Gemma 4 26B,16 bits,find 8 codes,code8-r14,1,ok,582
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010011,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010014,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010015,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010018,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010021,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010022,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010023,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010024,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010026,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010028,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010030,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-113010033,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000037,0,ok,7
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000038,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000039,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000040,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000041,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000043,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000045,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000047,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000049,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000050,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000051,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-14000060,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050017,0,ok,6
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050018,0,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050019,0,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050020,1,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050024,0,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050026,0,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050027,1,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050030,1,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050031,1,ok,11
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050034,1,ok,11
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050036,1,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-515050038,1,ok,13
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070012,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070013,0,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070014,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070016,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070020,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070024,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070025,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070027,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070030,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070031,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070033,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-714070035,0,cut off,128
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090034,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090040,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090045,0,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090046,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090048,1,ok,19
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090050,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090051,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090052,1,ok,9
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090055,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090056,1,ok,4
+second trial,Gemma 4 26B,16 bits,counting,oolong-913090057,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,chain,chain-t00,1,ok,210
+second trial,Qwen 3.6 35B,16 bits,chain,chain-t01,1,ok,858
+second trial,Qwen 3.6 35B,16 bits,chain,chain-t02,1,ok,203
+second trial,Qwen 3.6 35B,16 bits,chain,chain-t04,1,ok,838
+second trial,Qwen 3.6 35B,16 bits,chain,chain-t05,1,ok,767
+second trial,Qwen 3.6 35B,16 bits,chain,chain-t09,1,ok,206
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r00,1,ok,1161
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r01,1,ok,1139
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r02,1,ok,1116
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r03,1,ok,1125
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r04,1,ok,1130
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r05,1,ok,1177
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r06,1,ok,1111
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r07,1,ok,1169
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r08,1,ok,1165
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r09,1,ok,1134
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r10,1,ok,1172
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r11,1,ok,1104
+second trial,Qwen 3.6 35B,16 bits,find 16 codes,code16-r12,1,ok,1146
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r00,1,ok,302
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r01,1,ok,323
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r02,1,ok,321
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r03,1,ok,298
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r04,1,ok,309
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r05,1,ok,313
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r06,1,ok,309
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r07,1,ok,323
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r08,1,ok,297
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r09,1,ok,304
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r10,1,ok,293
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r11,1,ok,303
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r12,1,ok,316
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r13,1,ok,321
+second trial,Qwen 3.6 35B,16 bits,find 4 codes,code4-r14,1,ok,322
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r00,1,ok,596
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r01,1,ok,557
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r02,1,ok,589
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r03,1,ok,611
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r04,1,ok,578
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r05,1,ok,583
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r06,1,ok,593
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r07,1,ok,582
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r08,1,ok,554
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r09,1,ok,597
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r10,1,ok,556
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r11,1,ok,596
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r12,1,ok,585
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r13,1,ok,589
+second trial,Qwen 3.6 35B,16 bits,find 8 codes,code8-r14,1,ok,584
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010011,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010014,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010015,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010018,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010021,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010022,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010023,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010024,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010026,0,cut off,128
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010028,1,ok,2
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010030,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-113010033,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000037,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000038,0,ok,5
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000039,0,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000040,1,ok,10
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000041,1,ok,10
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000043,1,ok,10
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000045,1,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000047,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000049,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000050,1,ok,10
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000051,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-14000060,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050017,0,wrong form,7
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050018,0,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050019,1,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050020,0,cut off,128
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050024,1,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050026,0,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050027,1,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050030,0,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050031,1,ok,11
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050034,1,ok,11
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050036,1,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-515050038,1,ok,13
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070012,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070013,0,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070014,1,ok,10
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070016,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070020,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070024,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070025,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070027,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070030,1,ok,19
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070031,0,ok,20
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070033,1,ok,2
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-714070035,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090034,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090040,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090045,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090046,0,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090048,0,ok,19
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090050,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090051,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090052,1,ok,9
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090055,0,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090056,1,ok,4
+second trial,Qwen 3.6 35B,16 bits,counting,oolong-913090057,1,ok,9
