@@ -22,10 +22,10 @@ All times are UTC, on 27 December 2026 unless another day is named.
 
 - **The marking was repaired.** `MARKING-FAULT.md` tells the whole story.
   - The script counted some chains as right although the final answer gave only 2, 3 or 4 of the 5 names.
-  - Session A found it while reading answers of Qwen3 8B by hand. Its scores were already known then. No score of the two other models with a smaller cache had been seen.
+  - Session A found it while reading answers of Qwen3 8B by hand. Its scores were already known then. From the main run, no score of the two other models with a smaller cache had been seen. The first trial's were known, 5 questions of each kind.
   - The repair is the same for all models and all cache sizes. The rules' own limit for a repair, more than 4 of 90 answers read by hand, was not reached. It was a decision.
   - It turned 12 answers from right to wrong, 11 of Qwen3 8B and 1 of Gemma, and none the other way. All six verdicts stay the same.
-- **More answers were read than first planned.** The pick was widened twice, at 14:45 and 14:52. In the end 57 answers were read by two Claude sessions, each on its own, with the cache size hidden. They agreed on all of them.
+- **More answers were read than first planned.** The pick was widened twice, at 14:45 and 14:52. In the end 57 answers were read by two Claude sessions, each on its own, from lists without the cache size. They agreed on all of them. But session A had already seen the size for at least 42 of the 47 answers from Qwen3 8B, while it was looking for the fault, and the script's mark for some. The repaired script alone gives the same 57 marks.
 - **The test of the repaired marking ran four times.** The first run said "all passed" and was wrong: none of the new cases had run. The second failed on one made-up case. The third passed after the expectation for that case was changed. The fourth, after the last block, ran the same cases again and printed how many: 5,460 of 5,460. `RULES-EXTRA.md`, point 6, has the details of the first three.
 
 ## Known faults that stay
@@ -43,7 +43,7 @@ All times are UTC, on 27 December 2026 unless another day is named.
 
 In the files marked "edited copy", names of sessions, computer paths and account details were changed. These places were also shortened:
 
-- `kv-cache-main/RESULTS.md`: a remark about the account's bill, and the words "Not published".
+- `kv-cache-main/RESULTS.md`: a remark about the account's bill, and the words "Not published". On 31 December four sentences were also made more exact: the ranges for each kind of question, the scores known at the repair, what session A had seen before reading, and the type of card. No figure changed.
 - `kv-cache-retest/RESULTS-RETEST.md`: two readings of the account's bill. The first section here says what they were about.
 - `kv-cache-compression/RULES.md`: a link to a plan that is not here, and a remark about the account.
 - `kv-cache-compression/RUNBOOK.md`: two remarks about the account.

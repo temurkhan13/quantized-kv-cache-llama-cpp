@@ -22,9 +22,9 @@ A point is one right answer in 100 questions.
 - **"Not clear" does not mean broken.** The likely range for Qwen3 8B at 4 bits goes from 6.2 points lost to 1.9 won, so 560 questions are too few to decide.
 - **The gains are not a benefit.** Gemma and Qwen 3.6 got more answers right with a smaller cache, but zero is inside every range.
 - **The 130 chain questions alone can only show very large losses.** The other 430 are tool calls, and they carry most of the result.
-- **A second, smaller test calls 4 bits "not free" on Gemma.** It uses [Held Out Lab](https://heldoutlab.substack.com/p/i-tested-the-q8_0-kv-cache-is-free)'s 96 questions and their rule. The verdict rests on 4 questions, and their rule says "not free" by chance up to about 1 time in 10.
+- **A second, smaller test calls 4 bits "not free" on Gemma.** It uses [Held Out Lab](https://heldoutlab.substack.com/p/i-tested-the-q8_0-kv-cache-is-free)'s 96 questions and their rule. The verdict rests on 4 questions, and their rule says "not free" by chance up to about 1 time in 10 for each cache size.
 - **The texts had 14,000 to 31,000 tokens.** The second test on Gemma goes up to about 54,500. Nothing here covers longer ones.
-- **One set-up:** one NVIDIA L40S, llama.cpp b13368, one user at a time, thinking off, temperature 0, and one file per model, each quantized itself. The second test on Gemma ran at temperature 1.0, as Held Out Lab did.
+- **One set-up:** one type of card (NVIDIA L40S), llama.cpp b13368, one user at a time, thinking off, temperature 0, and one file per model, each quantized itself. The second test on Gemma ran at temperature 1.0, as Held Out Lab did.
 - **Don't carry this over to other models.** Qwen2.5 7B fell from 88 to 0 right answers of 100 at 4 bits.
 - **I repaired the marking after I had seen the scores of the first model.** All six verdicts are the same with and without the repair.
 - **Claude did the work, not a person.** I ran this study with Claude Code. One session wrote the scripts and ran the tests, a second checked them, and a third made decisions on the way.
@@ -60,7 +60,7 @@ Some words in these files need explaining:
 | `kv-cache-main/data/main-questions.jsonl` | The 560 questions with their full texts, and 30 more (`code16`) that were never asked |
 | `kv-cache-main/out/answers-20261227-182925.jsonl` | Every answer of the main run |
 | `kv-cache-main/out/doubt-*` | The 57 unclear answers, with the marks of both readers and the key |
-| `kv-cache-main/out/notes-20261227-182925.jsonl` | The start logs of llama.cpp. The memory figures come from here |
+| `kv-cache-main/out/notes-20261227-182925.jsonl` | The start logs of llama.cpp. Most memory figures come from here. Those of Gemma and Qwen 3.6 at 8,192 and 262,144 tokens come from the notes in `kv-cache-retest/out/` |
 | `kv-cache-heldout/data/`, `out/` | The same for the second test on Gemma |
 | `trial_marks.csv` | The marks of every question in both trials |
 

@@ -41,7 +41,7 @@ In brackets: the range, 95% for all six results together.
 
 ## Each kind apart
 
-No verdicts here, the rules give them only for the total.
+No verdicts here, the rules give them only for the total. The ranges are 95% for each one, not for all six together.
 
 | Model | Kind | Not squeezed | 8 bit | 4 bit |
 |---|---|---|---|---|
@@ -144,9 +144,9 @@ Reading was 1 to 6% slower in the main run, and 7 to 8% slower at Held Out Lab's
 
 ## The marking, and what we changed
 
-**We found and repaired a fault in the marking after seeing the scores of the first model, Qwen3 8B.** The program counted some chains as right although the final answer gave only 2, 3 or 4 of the 5 names, because a line that explains the way names all five. No squeezed score of the two other models had been seen. The repair is the same for all models and sizes, and all six verdicts are the same with and without it.
+**We found and repaired a fault in the marking after seeing the scores of the first model, Qwen3 8B.** The program counted some chains as right although the final answer gave only 2, 3 or 4 of the 5 names, because a line that explains the way names all five. From the main run, no squeezed score of the two other models had been seen. The first trial's were known, 5 questions of each kind. The repair is the same for all models and sizes, and all six verdicts are the same with and without it.
 
-The program marks, and unclear answers are read by two sessions, each for itself, with the size hidden. Both are Claude sessions, not people.
+The program marks, and unclear answers are read by two sessions, each for itself, from lists without the size. Session A had already seen the size for at least 42 of the 47 answers from Qwen3 8B. Both are Claude sessions, not people.
 
 | Model | Answers read | The two readers differed | Changed against the old rule |
 |---|---|---|---|
@@ -171,7 +171,7 @@ The repaired program alone gave the same mark on all 57.
 
 ## Other limits
 
-- One card (NVIDIA L40S), one version of llama.cpp (b13368), one file for each model, and each file is itself squeezed: 6 bit for Qwen3 8B, 4 bit for the two others.
+- One type of card (NVIDIA L40S), one version of llama.cpp (b13368), one file for each model, and each file is itself squeezed: 6 bit for Qwen3 8B, 4 bit for the two others.
 - One user at a time, thinking off, the most likely word piece each time. Only Held Out Lab's test lets chance play a part.
 - Gemma and Qwen 3.6 were tested far below their maximum length: 14,000 to 31,000 word pieces, and Gemma up to 54,500 in Held Out Lab's test.
 - Qwen 3.6 got 95% of the chains right without squeezing. Little room is left there to show a small loss or a gain.
