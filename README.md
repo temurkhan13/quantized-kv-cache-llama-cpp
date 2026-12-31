@@ -23,7 +23,7 @@ A point is a percentage point, one right answer in 100 questions.
 - **I couldn't tell if the higher scores were more than chance.** Gemma and Qwen 3.6 got more answers right with a smaller cache, but zero is inside every range.
 - **The 130 chain questions alone can only show very large losses.** The other 430 are tool calls, and they carry most of the result.
 - **A second, smaller test calls 4 bits "not free" on Gemma.** It uses [Held Out Lab](https://heldoutlab.substack.com/p/i-tested-the-q8_0-kv-cache-is-free)'s 96 questions and their rule. The verdict rests on 4 questions at one text length, and over all 96 questions the result is open. Their rule says "not free" by chance up to about 1 time in 10 for each cache size, if 15% of the answers change by chance.
-- **The texts had 14,000 to 31,000 tokens.** The second test on Gemma goes up to about 54,500. Nothing here covers longer ones.
+- **The texts had about 14,000 to 31,000 tokens.** The second test on Gemma goes up to about 54,500. Nothing here covers longer ones.
 - **One set-up:** one type of card (NVIDIA L40S), llama.cpp b13368, one user at a time, thinking off, temperature 0, and one file per model, each quantized itself. The second test on Gemma ran at temperature 1.0, as Held Out Lab did.
 - **Don't carry this over to other models.** Qwen2.5 7B fell from 88 to 0 right answers of 100 at 4 bits.
 - **I repaired the marking after I had seen the scores of the first model.** All six verdicts are the same with and without the repair.
