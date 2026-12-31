@@ -138,7 +138,7 @@ Word pieces written in a second, not squeezed / 8 bit / 4 bit [M]. Each is the m
 | Gemma 4 26B | 125 / 118 / 118 | 116 / 100 / 102 |
 | Qwen 3.6 35B | 152 / 151 / 150 | 143 / 141 / 140 |
 
-Squeezed, Gemma writes about 6% slower on the tool calls and 12 to 14% slower on the longer chains. In our run of Held Out Lab's longest texts it went from 106 to 83, 22% slower. Qwen3 8B gets a little faster, Qwen 3.6 stays about the same.
+Squeezed, Gemma writes 5 to 6% slower on the tool calls and 12 to 13% slower on the longer chains, counted from the speeds before rounding. In our run of Held Out Lab's longest texts it went from 106 to 83, 21 to 22% slower. Qwen3 8B gets a little faster, Qwen 3.6 stays about the same.
 
 Reading was 1 to 6% slower in the main run, and 7 to 8% slower at Held Out Lab's longest texts.
 
