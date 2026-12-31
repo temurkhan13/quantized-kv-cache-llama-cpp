@@ -175,7 +175,7 @@ The repaired program alone gave the same mark on all 57.
 
 - One type of card (NVIDIA L40S), one version of llama.cpp (b13368), one file for each model, and each file is itself squeezed: 6 bit for Qwen3 8B, 4 bit for the two others.
 - One user at a time, thinking off, the most likely word piece each time. Only Held Out Lab's test lets chance play a part.
-- Gemma and Qwen 3.6 were tested far below their maximum length: 14,000 to 31,000 word pieces, and Gemma up to 54,500 in Held Out Lab's test.
+- Gemma and Qwen 3.6 were tested far below their maximum length: about 14,000 to 31,000 word pieces, and Gemma up to 54,500 in Held Out Lab's test.
 - Qwen 3.6 got 95% of the chains right without squeezing. Little room is left there to show a gain. A small loss could go unseen too, because 130 questions are few.
 - Counting questions and codes were dropped before the main run. Counting was too hard and codes too easy, no code question was wrong. The codes were the coordinating session's decision, because two answers were missing and the rule there said "unfinished".
 - Qwen3 8B had 8 of its first 32 chains right without squeezing. The rule asked for 7, so its chains stayed in the total.

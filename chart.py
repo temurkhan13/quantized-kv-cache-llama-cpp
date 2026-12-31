@@ -40,6 +40,6 @@ for i, (n, _) in enumerate(NAMES):
     for j, s in enumerate(("q8", "q4")):
         d, a, b = res[n, s]; yy = y + j * 48
         ax.plot([px(a), px(b)], [yy, yy], color=COL[s], lw=4, solid_capstyle="round"); ax.plot(px(d), yy, "o", ms=11, color=COL[s], mec="white", mew=1.5)
-for k, s in enumerate(("560 questions per setting, with 14,000 to 31,000 tokens of text each.", "Dot: measured change. Line: likely range, 95% for all six together.", "Line clear of the shaded part: a loss of 5 points or more is ruled out.", "A smaller second test calls 4 bits \"not free\" on Gemma at one length.")): t(50, 1252 + 40 * k, s, 15, MUT)
+for k, s in enumerate(("560 questions per setting, with about 14,000 to 31,000 tokens of text each.", "Dot: measured change. Line: likely range, 95% for all six together.", "Line clear of the shaded part: a loss of 5 points or more is ruled out.", "A smaller second test calls 4 bits \"not free\" on Gemma at one length.")): t(50, 1252 + 40 * k, s, 15, MUT)
 t(50, 1430, "temhan.dev", 15, MUT)
 fig.savefig(sys.argv[2], facecolor="white"); print({k: v for k, v in mem.items()}, res)
