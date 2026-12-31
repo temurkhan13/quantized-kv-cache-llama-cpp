@@ -11,7 +11,7 @@ In llama.cpp, a model keeps numbers for every word piece it has read. That is th
 - **8 bit:** for all three models we can rule out a loss of 5 points or more on our kind of questions.
 - **4 bit:** the same for Gemma 4 26B and Qwen 3.6 35B. For Qwen3 8B we can't, so it is not clear.
 - **It saves a lot only on Qwen3 8B:** at 4 bit up to a third of the card's memory. The two newer models need so little cache that 4 bit saves 2 to 3% at 32,000 word pieces and 12 to 13% at their maximum.
-- **A second, smaller test on Gemma does not agree at 4 bit.** By Held Out Lab's rule, 4 bit is "not free" there. It rests on 4 questions, but it belongs next to our result.
+- **A second, smaller test raises a concern about Gemma at 4 bit.** By Held Out Lab's rule, 4 bit is "not free" there, because of one text length. It rests on 4 questions, but it belongs next to our result.
 
 So 4 bit saves most on the one model where our result is not clear.
 
@@ -123,14 +123,14 @@ The whole card, in MiB [M].
 **When is squeezing worth it, for one user:**
 
 - **Qwen3 8B: often.** On an 8 GB card the longest text goes from about 11,000 word pieces to about 21,000 at 8 bit and 38,000 at 4 bit [C]. Our result supports 8 bit. For 4 bit it is not clear.
-- **Gemma: hardly ever.** Its longest text fits on a 24 GB card without squeezing.
-- **Qwen 3.6: only for very long texts on a 24 GB card.** Its maximum fits only at 4 bit. Our questions for it were at most 31,000 word pieces long, so our result says nothing about 4 bit at 262,144.
+- **Gemma: hardly ever.** By the measured memory (22,463 MiB), its longest text would fit on a 24 GB card (24,576 MiB) without squeezing [C].
+- **Qwen 3.6: only for very long texts on a 24 GB card.** By the measured memory, its maximum would fit only at 4 bit (23,425 MiB). At 8 bit it is 129 MiB too much (24,705) [C]. Our questions for it were at most 31,000 word pieces long, so our result says nothing about 4 bit at 262,144.
 
 The rest, with the sums and the working space: [MEMORY-SAVED.md](../kv-cache-retest/MEMORY-SAVED.md). Some of its rows were calculated before this run and differ by up to 30 MiB. The measured ones here count. With several users at once the saving counts for each of them.
 
 ## Speed
 
-Word pieces written in a second, not squeezed / 8 bit / 4 bit [M]:
+Word pieces written in a second, not squeezed / 8 bit / 4 bit [M]. Each is the median over the answers with at least 30 word pieces, without the time for reading:
 
 | Model | Tool calls | Chains |
 |---|---|---|
@@ -141,6 +141,8 @@ Word pieces written in a second, not squeezed / 8 bit / 4 bit [M]:
 Squeezed, Gemma writes about 6% slower on the tool calls and 12 to 14% slower on the longer chains. In our run of Held Out Lab's longest texts it went from 106 to 83, 22% slower. Qwen3 8B gets a little faster, Qwen 3.6 stays about the same.
 
 Reading was 1 to 6% slower in the main run, and 7 to 8% slower at Held Out Lab's longest texts.
+
+The whole request is another measure: the mean over all questions, reading included. Qwen3 8B took 2.67 / 2.76 / 2.73 seconds for a tool call and 15.44 / 15.03 / 14.43 for a chain. So its tool calls took a little longer, although it wrote a little faster. It was one run.
 
 ## The marking, and what we changed
 
@@ -174,7 +176,7 @@ The repaired program alone gave the same mark on all 57.
 - One type of card (NVIDIA L40S), one version of llama.cpp (b13368), one file for each model, and each file is itself squeezed: 6 bit for Qwen3 8B, 4 bit for the two others.
 - One user at a time, thinking off, the most likely word piece each time. Only Held Out Lab's test lets chance play a part.
 - Gemma and Qwen 3.6 were tested far below their maximum length: 14,000 to 31,000 word pieces, and Gemma up to 54,500 in Held Out Lab's test.
-- Qwen 3.6 got 95% of the chains right without squeezing. Little room is left there to show a small loss or a gain.
+- Qwen 3.6 got 95% of the chains right without squeezing. Little room is left there to show a gain. A small loss could go unseen too, because 130 questions are few.
 - Counting questions and codes were dropped before the main run. Counting was too hard and codes too easy, no code question was wrong. The codes were the coordinating session's decision, because two answers were missing and the rule there said "unfinished".
 - Qwen3 8B had 8 of its first 32 chains right without squeezing. The rule asked for 7, so its chains stayed in the total.
 - Some tool calls have strict right answers, for example a date without a year has to be in 2023. That is equal at all sizes.

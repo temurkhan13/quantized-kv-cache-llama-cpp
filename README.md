@@ -4,25 +4,25 @@ A test by Temur Khan, December 2026. I ran Qwen3 8B, Gemma 4 26B and Qwen 3.6 35
 
 [Read the write-up](https://temhan.dev/posts/quantized-kv-cache-llama-cpp/) · [Browse the results on Hugging Face](https://huggingface.co/datasets/temurkhan13/quantized-kv-cache-llama-cpp)
 
-**The model that saves the most is also the one I can't clear at 4 bits.**
+**Qwen3 8B saves the most VRAM. At 4 bits, 560 questions couldn't settle if it loses right answers.**
 
-![VRAM saved, and the change in right answers](chart.png)
+![Total VRAM saved, and the change in accuracy in percentage points](chart.png)
 
-| Model | VRAM saved with 32,768 tokens of context, 8 / 4 bits | Right of 560 at 16 / 8 / 4 bits | Loss over 5 points at 8 bits | At 4 bits |
+| Model | Total VRAM saved with 32,768 tokens of context, 8 / 4 bits | Right of 560 at 16 / 8 / 4 bits | Loss of 5 points or more at 8 bits | At 4 bits |
 |---|---|---|---|---|
 | Qwen3 8B | 19% / 29% | 405 / 398 / 393 | ruled out | **not clear** |
 | Gemma 4 26B | 2% / 3% | 484 / 492 / 487 | ruled out | ruled out |
 | Qwen 3.6 35B | 1% / 2% | 493 / 498 / 503 | ruled out | ruled out |
 
-A point is one right answer in 100 questions.
+A point is a percentage point, one right answer in 100 questions.
 
 ## Read this before you quote it
 
 - **"Ruled out" does not mean free.** A loss smaller than 5 points is still possible.
 - **"Not clear" does not mean broken.** The likely range for Qwen3 8B at 4 bits goes from 6.2 points lost to 1.9 won, so 560 questions are too few to decide.
-- **The gains are not a benefit.** Gemma and Qwen 3.6 got more answers right with a smaller cache, but zero is inside every range.
+- **I couldn't tell if the higher scores were more than chance.** Gemma and Qwen 3.6 got more answers right with a smaller cache, but zero is inside every range.
 - **The 130 chain questions alone can only show very large losses.** The other 430 are tool calls, and they carry most of the result.
-- **A second, smaller test calls 4 bits "not free" on Gemma.** It uses [Held Out Lab](https://heldoutlab.substack.com/p/i-tested-the-q8_0-kv-cache-is-free)'s 96 questions and their rule. The verdict rests on 4 questions, and their rule says "not free" by chance up to about 1 time in 10 for each cache size.
+- **A second, smaller test calls 4 bits "not free" on Gemma.** It uses [Held Out Lab](https://heldoutlab.substack.com/p/i-tested-the-q8_0-kv-cache-is-free)'s 96 questions and their rule. The verdict rests on 4 questions at one text length, and over all 96 questions the result is open. Their rule says "not free" by chance up to about 1 time in 10 for each cache size, if 15% of the answers change by chance.
 - **The texts had 14,000 to 31,000 tokens.** The second test on Gemma goes up to about 54,500. Nothing here covers longer ones.
 - **One set-up:** one type of card (NVIDIA L40S), llama.cpp b13368, one user at a time, thinking off, temperature 0, and one file per model, each quantized itself. The second test on Gemma ran at temperature 1.0, as Held Out Lab did.
 - **Don't carry this over to other models.** Qwen2.5 7B fell from 88 to 0 right answers of 100 at 4 bits.
@@ -48,7 +48,7 @@ Some words in these files need explaining:
 
 - "Squeezed" is quantized, "memory cache" is the KV cache, and "word pieces" are tokens.
 - `f16`, `q8` and `q4` are the cache at 16, 8 and 4 bits. `noise` is 16 bits again, with another batch size.
-- "Safe to 5 points" is what the write-up calls "loss over 5 points ruled out".
+- "Safe to 5 points" is what the write-up calls "loss of 5 points or more ruled out".
 - `qwen3` is Qwen3 8B, `gemma` is Gemma 4 26B, `qwen36` is Qwen 3.6 35B. `control` is Qwen2.5 7B, in the first trial only.
 - "Retest" is the second trial. `smoke` is a check with a tiny model, without a graphics card.
 - "Session A" wrote the scripts and ran the tests, "session B" checked them. "The coordinating session" is the third one. All three are Claude. "The author" is me.

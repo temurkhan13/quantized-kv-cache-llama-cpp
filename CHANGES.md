@@ -43,7 +43,8 @@ All times are UTC, on 27 December 2026 unless another day is named.
 
 In the files marked "edited copy", names of sessions, computer paths and account details were changed. These places were also shortened:
 
-- `kv-cache-main/RESULTS.md`: a remark about the account's bill, and the words "Not published". On 31 December four sentences were also made more exact: the ranges for each kind of question, the scores known at the repair, what session A had seen before reading, and the type of card. No figure changed.
+- `kv-cache-main/RESULTS.md`: a remark about the account's bill, and the words "Not published". On 31 December four sentences were also made more exact: the ranges for each kind of question, the scores known at the repair, what session A had seen before reading, and the type of card. Later that day six more were: what the second test on Gemma says, that the 24 GB sizes are calculated, how the speed was counted, the time for a whole request, and what Qwen 3.6's high score leaves room for. No figure and no verdict changed.
+- `chart.py`: on 31 December the labels and the caption were made clearer and larger. The figures are the same.
 - `kv-cache-retest/RESULTS-RETEST.md`: two readings of the account's bill. The first section here says what they were about.
 - `kv-cache-compression/RULES.md`: a link to a plan that is not here, and a remark about the account.
 - `kv-cache-compression/RUNBOOK.md`: two remarks about the account.
